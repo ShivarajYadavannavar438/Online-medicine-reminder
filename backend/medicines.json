@@ -1,0 +1,15 @@
+[
+  {
+    "name": "Morning Medicine",
+    "dosage": "500mg",
+    "times": ["14:30", "20:00"],
+    "precaution": "Take with food",
+    "description": "Daily medication reminder",
+    "notifications": {
+      "email": {
+        "enabled": true,
+        "address": "02fe23bcs134@kletech.ac.in"
+      }
+    }
+  }
+]
